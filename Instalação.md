@@ -14,4 +14,4 @@ sudo apt install -f
 2. Execute o instalador como administrador.
 3. Avance até a instalação finalizar.
 4. No fim da instalação do Recker, será solicitada a instalação do SoX. Efetue a instalação do SoX (sem essa dependência, não será possível iniciar as gravações). 
-5. Adicione o SoX no PATH do Windows. Até o momento (v1.0.0) a instalação do Recker não está fazendo essa adição automaticamente (Issue [#6](https://github.com/patrick-paludo/recker/issues/6)).
+5. Adicione o SoX no PATH do Windows. Até o momento (v1.0.0), a instalação do Recker não está fazendo essa adição automaticamente (Issue [#6](https://github.com/patrick-paludo/recker/issues/6)).
